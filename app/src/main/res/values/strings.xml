@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">EmployeeDB_App</string>
+
+    <string name="employee_registry">Employee Registry</string>
+    <string name="add_employee">Add Employee</string>
+    <string name="edit_employee">Edit Employee</string>
+    <string name="register_employee">Register Employee</string>
+    <string name="update_employee">Update Employee</string>
+    <string name="employee_id">Employee ID</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone Number</string>
+    <string name="address">Address</string>
+    <string name="city">City</string>
+    <string name="state">State</string>
+    <string name="postal_code">Postal Code</string>
+    <string name="department">Department</string>
+    <string name="role">Role</string>
+    <string name="location">Location</string>
+    <string name="gender">Gender</string>
+    <string name="age">Age</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="date_of_joining">Date of Joining</string>
+    <string name="salary">Salary</string>
+    <string name="emergency_contact">Emergency Contact</string>
+    <string name="required_field">*Required Field</string>
+    <string name="employee_registered">Employee registered successfully</string>
+    <string name="employee_updated">Employee updated successfully</string>
+    <string name="fill_required_fields">Please fill all required fields</string>
+    <string name="no_employees">No employees registered yet.\nTap + to add the first employee.</string>
+
+
+</resources>
